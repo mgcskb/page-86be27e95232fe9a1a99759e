@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chgyq.cn/sitemap.xml
